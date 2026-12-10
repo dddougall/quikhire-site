@@ -130,6 +130,7 @@
     .wrap { padding: 0 16px; }
     .facts li { grid-template-columns: 1fr; gap: 6px; }
     .top .wordmark { font-size: 1.35rem; }
+    .lang button { padding: 9px 10px; }
   }
   @media (prefers-reduced-motion: reduce) {
     .caret { animation: none; }
@@ -148,6 +149,7 @@
     <button type="button" data-lang="en" aria-pressed="true">EN</button>
     <button type="button" data-lang="es" aria-pressed="false">ES</button>
     <button type="button" data-lang="ht" aria-pressed="false">HT</button>
+    <button type="button" data-lang="pt" aria-pressed="false">PT</button>
   </div>
 </header>
 
@@ -209,7 +211,7 @@
   <section class="band sky" id="area">
     <div class="wrap">
       <h2 data-t="areaH">Built for South Florida</h2>
-      <p class="sub" data-t="areaP">QuikHire works in English, Spanish and Haitian Creole, and is launching in four counties.</p>
+      <p class="sub" data-t="areaP">QuikHire works in English, Spanish, Haitian Creole and Portuguese, and is launching in four counties.</p>
       <div class="area">
         <div>Miami-Dade</div><div>Broward</div><div>Palm Beach</div><div>St. Lucie</div>
       </div>
@@ -253,7 +255,7 @@
       f2p: "De las propinas siempre son para ti",
       f3n: "1 verificación", f3p: "La aprobación solo requiere una verificación de antecedentes. Sin entrevistas. Sin esperar licencias.",
       areaH: "Hecho para el sur de Florida",
-      areaP: "QuikHire funciona en inglés, español y criollo haitiano, y se lanza en cuatro condados.",
+      areaP: "QuikHire funciona en inglés, español, criollo haitiano y portugués, y se lanza en cuatro condados.",
       footTag: "Ayuda local, el mismo día.", contactH: "Contacto",
       legal: "Una compañía de responsabilidad limitada de Florida."
     },
@@ -275,28 +277,52 @@
       f2p: "Nan tout poubwa toujou pou ou",
       f3n: "1 verifikasyon", f3p: "Pou yo apwouve w, ou bezwen yon sèl verifikasyon dosye. Pa gen entèvyou. Pa gen tann lisans.",
       areaH: "Fèt pou Sid Florid",
-      areaP: "QuikHire mache an angle, an panyòl ak an kreyòl ayisyen, epi l ap lanse nan kat konte.",
+      areaP: "QuikHire mache an angle, an panyòl, an kreyòl ayisyen ak an pòtigè, epi l ap lanse nan kat konte.",
       footTag: "Èd lokal, menm jou a.", contactH: "Kontak",
       legal: "Yon konpayi responsablite limite nan Florid."
+    },
+    pt: {
+      h1a: "Ajuda hoje.", h1b: "Você define o preço.",
+      lede: "Descreva do que você precisa, defina seu orçamento e um vizinho com antecedentes verificados aceita o serviço. Receba ajuda no mesmo dia ou agende com até 24 horas de antecedência.",
+      soonA: "Em breve", soonB: "no iPhone e no Android",
+      where: "Começando em Miami-Dade, Broward, Palm Beach e St. Lucie.",
+      demoYouPay: "Você paga", demoAccepted: "Aceito por um prestador perto de você",
+      howH: "Postar um serviço leva mais ou menos um minuto",
+      s1h: "Diga do que você precisa", s1p: "Escreva do jeito que mandaria uma mensagem para um amigo. O app escolhe a categoria certa para você.",
+      s2h: "Defina seu preço", s2p: "Você decide quanto o serviço vale. O valor fica retido no seu cartão e só é cobrado quando o serviço termina.",
+      s3h: "Serviço feito", s3p: "Um prestador da sua região aceita, avisa quando estiver a caminho e começa o trabalho.",
+      c1: "Coletas e Entregas", c2: "Tarefas", c3: "Limpeza", c4: "Lavanderia e Organização", c5: "Área externa e Gramado",
+      c6: "Consertos", c7: "Cuidados com pets", c8: "Outra coisa? Poste em Outro",
+      proH: "Ganhe dinheiro no seu próprio horário",
+      proP: "Pegue serviços perto de você quando for bom para você. Você vê o pagamento antes de aceitar e recebe pelo app.",
+      f1n: "3 serviços", f1p: "Seus três primeiros serviços concluídos são sem comissão.",
+      f2p: "Das gorjetas são sempre suas",
+      f3n: "1 verificação", f3p: "Para ser aprovado, basta uma verificação de antecedentes. Sem entrevistas. Sem esperar licenças.",
+      areaH: "Feito para o sul da Flórida",
+      areaP: "O QuikHire funciona em inglês, espanhol, crioulo haitiano e português, e está sendo lançado em quatro condados.",
+      footTag: "Ajuda local, no mesmo dia.", contactH: "Contato",
+      legal: "Uma sociedade de responsabilidade limitada da Flórida."
     },
     // Example posts in the hero card — they take turns
     demos: [
       {
         price: "$45",
-        cat: { en: "Outdoor & Lawn", es: "Jardín y exteriores", ht: "Lakou ak Gazon" },
+        cat: { en: "Outdoor & Lawn", es: "Jardín y exteriores", ht: "Lakou ak Gazon", pt: "Área externa e Gramado" },
         text: {
           en: "Mow my front and back lawn this afternoon. Mower's in the garage.",
           es: "Cortar el césped de enfrente y atrás esta tarde. La podadora está en el garaje.",
-          ht: "Koupe gazon devan ak dèyè lakay mwen apremidi a. Machin gazon an nan garaj la."
+          ht: "Koupe gazon devan ak dèyè lakay mwen apremidi a. Machin gazon an nan garaj la.",
+          pt: "Cortar a grama da frente e dos fundos hoje à tarde. O cortador está na garagem."
         }
       },
       {
         price: "$110",
-        cat: { en: "Cleaning", es: "Limpieza", ht: "Netwayaj" },
+        cat: { en: "Cleaning", es: "Limpieza", ht: "Netwayaj", pt: "Limpeza" },
         text: {
           en: "Clean my 2-bedroom apartment today. Kitchen, both bathrooms and the floors. I have the supplies.",
           es: "Limpiar mi apartamento de 2 cuartos hoy. La cocina, los dos baños y los pisos. Tengo los productos.",
-          ht: "Netwaye apatman 2 chanm mwen jodi a. Kizin nan, de twalèt yo ak atè a. Mwen gen pwodwi yo."
+          ht: "Netwaye apatman 2 chanm mwen jodi a. Kizin nan, de twalèt yo ak atè a. Mwen gen pwodwi yo.",
+          pt: "Limpar meu apartamento de 2 quartos hoje. A cozinha, os dois banheiros e o chão. Tenho os produtos."
         }
       }
     ]
@@ -333,7 +359,7 @@
   }
 
   function setLang(lang) {
-    document.documentElement.lang = lang;
+    document.documentElement.lang = lang === "pt" ? "pt-BR" : lang;
     currentLang = lang;
     nodes.forEach(n => { n.textContent = T[lang] ? (T[lang][n.dataset.t] || n.dataset.en) : n.dataset.en; });
     document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lang));
@@ -347,9 +373,9 @@
   let start = "en";
   try {
     const nav = (navigator.language || "").toLowerCase();
-    start = localStorage.getItem("qh-lang") || (nav.startsWith("es") ? "es" : nav.startsWith("ht") ? "ht" : "en");
+    start = localStorage.getItem("qh-lang") || (nav.startsWith("es") ? "es" : nav.startsWith("ht") ? "ht" : nav.startsWith("pt") ? "pt" : "en");
   } catch (e) {}
-  if (!["en", "es", "ht"].includes(start)) start = "en";
+  if (!["en", "es", "ht", "pt"].includes(start)) start = "en";
   setLang(start);
 </script>
 </body>
