@@ -165,13 +165,10 @@
 </head>
 <body>
 <script>
-  // Pick the view before anything is drawn. A link to #help or #earn always
-  // wins; otherwise people go back to the side they chose last time.
+  // Pick the view before anything is drawn. Every visit opens with the
+  // question, unless the link itself says #help or #earn.
   (function () {
     var v = location.hash.slice(1);
-    if (v !== "start" && v !== "help" && v !== "earn") {
-      try { v = localStorage.getItem("qh-view"); } catch (e) {}
-    }
     document.body.dataset.view = v === "help" || v === "earn" ? v : "start";
   })();
 </script>
@@ -515,7 +512,6 @@
   function setView(view, scroll) {
     document.body.dataset.view = view;
     document.querySelectorAll(".switch a").forEach(a => a.setAttribute("aria-current", a.hash === "#" + view));
-    try { localStorage.setItem("qh-view", view); } catch (e) {}
     if (scroll) window.scrollTo(0, 0);
     if (view === "start") clearTimeout(timer); else playDemo();
   }
